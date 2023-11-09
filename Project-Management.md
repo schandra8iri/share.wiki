@@ -104,3 +104,32 @@ It's common for Agile teams to use a combination of these methods based on the s
 
 
 
+7. How do you monitor and report progress during a sprint or project phase
+
+Monitoring and reporting progress during a sprint or project phase is essential for ensuring that the work stays on track. Here's a general process to follow:
+
+1. Define Objectives: Start by setting clear objectives and goals for the sprint or project phase. These should be specific, measurable, achievable, relevant, and time-bound (SMART).
+
+2. Use a Project Management Tool: Utilize project management tools like Jira, Trello, or Asana to track tasks, assign responsibilities, and monitor progress. These tools provide a visual representation of the project's status.
+
+3. Daily Standup Meetings: Conduct daily standup meetings with the team to discuss progress, challenges, and plans for the day. This helps in keeping everyone informed and aligned.
+
+4. Task Boards or Kanban: Visualize the workflow using task boards or Kanban boards, where tasks are moved from "To-Do" to "In Progress" to "Done." This provides a clear picture of work in progress.
+
+5. Burndown Charts: Use burndown charts to track the rate at which work is being completed and to predict if the team will meet its goals within the sprint or project timeline.
+
+6. Sprint Reviews: For Scrum projects, hold sprint reviews at the end of each sprint to demonstrate what was accomplished and gather feedback from stakeholders.
+
+7. Progress Reports: Create regular progress reports or dashboards that summarize key metrics, accomplishments, and issues. Share these reports with the team and stakeholders.
+
+8. Issue and Risk Tracking: Maintain a list of issues and risks that may impact the project's progress. Address these as they arise to prevent delays.
+
+9. Adjust and Adapt: Be prepared to adapt and adjust the project plan if needed. If you encounter issues or changes in requirements, update the plan accordingly.
+
+10. Communicate: Maintain open and transparent communication with the team and stakeholders. Regularly update them on progress and any changes to the plan.
+
+11. Celebrate Achievements: Recognize and celebrate milestones and achievements to motivate the team and boost morale.
+
+12. Retrospectives: Conduct retrospectives at the end of each sprint or project phase to reflect on what went well and what could be improved in the next iteration.
+
+Remember that the specific tools and techniques you use may vary depending on the methodology you follow (e.g., Agile, Waterfall) and the nature of the project. The key is to maintain a clear, real-time understanding of progress and promptly address any obstacles that may arise.
